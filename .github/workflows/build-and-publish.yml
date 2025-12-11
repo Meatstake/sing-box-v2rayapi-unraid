@@ -55,5 +55,5 @@ jobs:
           build-args: |
             SING_BOX_VERSION=${{ env.LATEST_TAG }}
           tags: |
-            ghcr.io/meatstake/${{ env.IMAGE_NAME }}:latest
-            ghcr.io/meatstake/${{ env.IMAGE_NAME }}:${{ env.LATEST_TAG }}
+            ghcr.io/meatstake/sing-box-v2rayapi:latest
+            ghcr.io/meatstake/sing-box-v2rayapi:${{ env.LATEST_TAG }}
